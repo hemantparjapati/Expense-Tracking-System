@@ -1,0 +1,111 @@
+2025-09-26 19:51:17,501 - database_helper - INFO - insert_expense_record called with date: 2025-09-24 ,amount:20 ,category:grocery ,notes:cold soap 
+2025-09-26 19:51:17,553 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-28
+2025-09-26 19:51:17,558 - database_helper - INFO - fetch_expenses_for_date called with 2025-09-24
+2025-09-26 19:51:17,563 - database_helper - INFO - delete_expense_record called with 2025-07-18
+2025-09-26 19:51:17,567 - database_helper - INFO - fetch_expenses_for_date called with 2025-09-24
+2025-09-26 19:51:17,572 - database_helper - INFO - fetch_expense_summary called with start:2024-08-01 ,end:2024-08-05
+2025-09-26 19:52:22,948 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-09-26 19:53:54,432 - database_helper - INFO - delete_expense_record called with 2025-07-18
+2025-09-26 19:53:54,439 - database_helper - INFO - insert_expense_record called with date: 2025-07-18 ,amount:3000.0 ,category:Rent ,notes:Monthly rent payment 
+2025-09-26 19:53:54,447 - database_helper - INFO - insert_expense_record called with date: 2025-07-18 ,amount:200.0 ,category:Food ,notes:Panner momos 
+2025-09-26 19:53:54,453 - database_helper - INFO - insert_expense_record called with date: 2025-07-18 ,amount:2300.0 ,category:Hospital ,notes:Ligament damage fiber cast plaster 
+2025-09-26 19:53:54,460 - database_helper - INFO - insert_expense_record called with date: 2025-07-18 ,amount:436.0 ,category:Shopping ,notes:thomsa scott blue jeans 
+2025-09-26 22:35:59,281 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-09-26 22:36:02,831 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-09-26 22:37:07,474 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-09-26 22:37:21,769 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-09-26 22:37:28,146 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-06
+2025-09-26 22:44:15,206 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-06
+2025-09-26 22:44:33,640 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-06
+2025-09-26 22:46:04,254 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-06
+2025-09-26 22:46:34,971 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-06
+2025-09-26 22:49:19,736 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-06
+2025-09-26 22:49:59,299 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-06
+2025-09-26 22:52:11,422 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-09-26 22:52:25,374 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-06
+2025-09-26 22:53:57,235 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-06
+2025-09-26 22:55:23,613 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-06
+2025-09-26 22:58:44,042 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-06
+2025-09-26 23:10:36,202 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-06
+2025-09-26 23:11:37,803 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-06
+2025-09-26 23:11:48,376 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-09-26 23:12:15,944 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-27
+2025-09-26 23:19:46,545 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-27
+2025-09-26 23:20:02,193 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-02
+2025-09-26 23:28:37,821 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-18
+2025-09-26 23:28:41,713 - database_helper - INFO - fetch_expenses_for_date called with 2024-07-18
+2025-09-26 23:28:45,331 - database_helper - INFO - fetch_expenses_for_date called with 2025-07-18
+2025-09-26 23:29:13,945 - database_helper - INFO - fetch_expenses_for_date called with 2025-07-18
+2025-09-26 23:29:30,095 - database_helper - INFO - fetch_expenses_for_date called with 2025-07-18
+2025-09-26 23:31:38,324 - database_helper - INFO - insert_expense_record called with date: 2025-09-24 ,amount:20 ,category:grocery ,notes:cold soap 
+2025-09-26 23:31:38,386 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-28
+2025-09-26 23:31:38,391 - database_helper - INFO - fetch_expenses_for_date called with 2025-09-24
+2025-09-26 23:31:38,396 - database_helper - INFO - delete_expense_record called with 2025-07-18
+2025-09-26 23:31:38,402 - database_helper - INFO - fetch_expenses_for_date called with 2025-09-24
+2025-09-26 23:31:38,407 - database_helper - INFO - fetch_expense_summary called with start:2024-08-01 ,end:2024-08-05
+2025-09-26 23:31:48,411 - database_helper - INFO - fetch_expenses_for_date called with 2025-07-18
+2025-09-26 23:32:02,224 - database_helper - INFO - fetch_expenses_for_date called with 2025-07-18
+2025-09-26 23:35:43,304 - database_helper - INFO - fetch_expenses_for_date called with 2025-07-18
+2025-09-26 23:35:45,357 - database_helper - INFO - delete_expense_record called with 2025-07-18
+2025-09-26 23:35:45,363 - database_helper - INFO - insert_expense_record called with date: 2025-07-18 ,amount:3000.0 ,category:Rent ,notes:kiraya 
+2025-09-26 23:35:45,376 - database_helper - INFO - insert_expense_record called with date: 2025-07-18 ,amount:478.0 ,category:Shopping ,notes:Thomos Scott blue jeans 
+2025-09-26 23:35:45,382 - database_helper - INFO - insert_expense_record called with date: 2025-07-18 ,amount:60.0 ,category:Food ,notes:Gulati burger 
+2025-09-26 23:35:45,389 - database_helper - INFO - insert_expense_record called with date: 2025-07-18 ,amount:200.0 ,category:Entertainment ,notes:Siyara movie 
+2025-09-26 23:35:45,395 - database_helper - INFO - insert_expense_record called with date: 2025-07-18 ,amount:2300.0 ,category:Other ,notes:Ligament Treatment 
+2025-09-27 00:10:30,281 - database_helper - INFO - fetch_expenses_for_date called with 2025-07-18
+2025-09-27 00:10:32,017 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-09-27 00:10:54,404 - database_helper - INFO - fetch_expenses_for_date called with 2025-07-18
+2025-09-28 00:04:06,576 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-09-28 00:10:03,661 - database_helper - INFO - insert_expense_record called with date: 2025-09-24 ,amount:20 ,category:grocery ,notes:cold soap 
+2025-09-28 00:10:03,807 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-28
+2025-09-28 00:10:03,822 - database_helper - INFO - fetch_expenses_for_date called with 2025-09-24
+2025-09-28 00:10:03,835 - database_helper - INFO - delete_expense_record called with 2025-07-18
+2025-09-28 00:10:03,854 - database_helper - INFO - fetch_expenses_for_date called with 2025-09-24
+2025-09-28 00:10:03,869 - database_helper - INFO - fetch_expense_summary called with start:2024-08-01 ,end:2024-08-05
+2025-09-28 00:20:18,191 - database_helper - INFO - fetch_expense_summary called with start:2024-08-01 ,end:2024-08-05
+2025-09-28 00:20:52,994 - database_helper - INFO - fetch_expense_summary called with start:2024-08-01 ,end:2024-08-05
+2025-09-28 00:23:32,445 - database_helper - INFO - insert_expense_record called with date: 2025-09-24 ,amount:20 ,category:grocery ,notes:cold soap 
+2025-09-28 00:23:32,569 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-28
+2025-09-28 00:23:32,582 - database_helper - INFO - fetch_expenses_for_date called with 2025-09-24
+2025-09-28 00:23:32,595 - database_helper - INFO - delete_expense_record called with 2025-07-18
+2025-09-28 00:23:32,607 - database_helper - INFO - fetch_expenses_for_date called with 2025-09-24
+2025-09-28 00:23:32,620 - database_helper - INFO - fetch_expense_summary called with start:2024-08-01 ,end:2024-08-05
+2025-09-28 00:24:25,029 - database_helper - INFO - fetch_expense_summary called with start:2024-08-01 ,end:2024-08-05
+2025-09-28 00:24:53,395 - database_helper - INFO - fetch_expense_summary called with start:2024-08-01 ,end:2024-08-05
+2025-09-28 00:30:14,850 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-15
+2025-09-28 00:30:25,564 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-05
+2025-09-28 00:40:53,931 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-05
+2025-09-28 00:54:53,264 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-05
+2025-09-28 00:54:56,899 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-05
+2025-09-28 00:57:53,992 - database_helper - INFO - fetch_expense_summary called with start:2024-08-01 ,end:2024-08-05
+2025-09-28 01:00:13,140 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-05
+2025-09-28 01:00:14,555 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-05
+2025-09-28 01:00:49,845 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-05
+2025-09-28 01:02:58,965 - database_helper - INFO - fetch_expense_summary called with start:2024-08-01 ,end:2024-08-04
+2025-09-28 01:08:07,239 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-05
+2025-09-28 01:08:57,925 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-05
+2025-09-28 01:09:00,227 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-05
+2025-09-28 01:09:03,557 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-05
+2025-09-28 01:09:18,732 - database_helper - INFO - fetch_expense_summary called with start:2024-08-01 ,end:2024-08-04
+2025-09-28 01:11:07,787 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-05
+2025-09-28 01:13:17,950 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-05
+2025-09-28 01:13:25,948 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-05
+2025-09-28 01:13:28,004 - database_helper - INFO - fetch_expense_summary called with start:2024-08-01 ,end:2024-08-05
+2025-09-28 01:15:45,879 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-05
+2025-09-28 01:15:47,941 - database_helper - INFO - fetch_expense_summary called with start:2024-08-01 ,end:2024-08-05
+2025-09-28 01:17:55,592 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-05
+2025-09-28 01:17:57,645 - database_helper - INFO - fetch_expense_summary called with start:2024-08-01 ,end:2024-08-05
+2025-09-28 01:18:11,468 - database_helper - INFO - fetch_expense_summary called with start:2024-08-01 ,end:2024-08-05
+2025-09-28 01:20:18,144 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-05
+2025-09-28 01:20:20,206 - database_helper - INFO - fetch_expense_summary called with start:2024-08-01 ,end:2024-08-05
+2025-09-28 01:20:44,175 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-05
+2025-09-28 01:20:46,239 - database_helper - INFO - fetch_expense_summary called with start:2024-08-01 ,end:2024-08-05
+2025-09-28 01:22:15,573 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-05
+2025-09-28 01:22:17,637 - database_helper - INFO - fetch_expense_summary called with start:2024-08-01 ,end:2024-08-05
+2025-09-28 01:23:34,155 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-05
+2025-09-28 01:23:38,969 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-05
+2025-09-28 01:23:41,022 - database_helper - INFO - fetch_expense_summary called with start:2024-08-01 ,end:2024-08-05
+2025-09-28 22:06:36,976 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-09-28 22:06:54,924 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-09-28 22:06:56,214 - database_helper - INFO - fetch_expenses_for_date called with 2024-08-01
+2025-09-28 22:06:58,295 - database_helper - INFO - fetch_expense_summary called with start:2024-08-01 ,end:2024-08-07
